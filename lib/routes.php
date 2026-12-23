@@ -112,7 +112,11 @@ function modelo_name(string $key): string
     }
     $brand = marca((string) ($m['brand'] ?? ''));
 
-    return trim(($brand['name'] ?? '') . ' ' . ($m['name'] ?? ''));
+    $brandName = (string) ($brand['name'] ?? '');
+    $name      = (string) ($m['name'] ?? '');
+
+    // "Star 150" already carries its brand.
+    return $brandName !== '' && str_starts_with($name, $brandName . ' ') ? $name : trim($brandName . ' ' . $name);
 }
 
 /** The model's specs that are complete facts, in the order the catalogue lists them. */
