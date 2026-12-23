@@ -135,7 +135,7 @@ foreach ($it as $f) {
     if ($f->getFilename() !== 'index.php') {
         continue;
     }
-    $rel = substr($f->getPath(), strlen(ROOT_DIR));
+    $rel = str_replace('\\', '/', substr($f->getPath(), strlen(ROOT_DIR)));   // Windows paths too
     if (preg_match('#^/(dist|tests|node_modules|deploy|docs|prompts|\.git)(/|$)#', $rel . '/')) {
         continue;
     }
