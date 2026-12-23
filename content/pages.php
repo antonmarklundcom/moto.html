@@ -27,9 +27,9 @@ declare(strict_types=1);
 
 return [
     '/' => [
-        'title'       => 'moto.com.py: motos en Paraguay, precios y guías',
-        'description' => 'Motos en Paraguay: modelos, precios publicados por fuentes reales, guías de '
-                       . 'compra, reparación y trámites. Consultá por WhatsApp.',
+        'title'       => 'moto.com.py: motos en Paraguay, guías de compra y papeles',
+        'description' => 'Motos en Paraguay: guías para elegir, comprar o vender una moto, calcular cuánto '
+                       . 'cuesta mantenerla y tener los papeles al día.',
         'h1'          => '',
         'lead'        => '',
         'leadSlug'    => 'consulta',
@@ -45,8 +45,8 @@ return [
 
     '/contacto' => [
         'title'       => 'Contacto',
-        'description' => 'Escribinos por WhatsApp o dejanos tus datos para consultar por una moto, un '
-                       . 'modelo o un trámite: te respondemos dentro del siguiente día hábil.',
+        'description' => 'Dejanos tus datos para consultar por una moto, un modelo o un trámite en Paraguay: '
+                       . 'te respondemos por WhatsApp o por teléfono.',
         'h1'          => '',
         'lead'        => '',
         'leadSlug'    => 'consulta',
@@ -55,7 +55,7 @@ return [
     /* Confirmation after a lead (PLAN §2.1): noindex, out of the sitemap. */
     '/gracias' => [
         'title'       => 'Recibimos tu consulta',
-        'description' => 'Recibimos tu consulta en moto.com.py. Te respondemos dentro del siguiente día hábil.',
+        'description' => 'Recibimos tu consulta en moto.com.py. Te respondemos por WhatsApp o por teléfono.',
         'h1'          => 'Recibimos tu consulta',
         'lead'        => '',
         'gate'        => 'never',

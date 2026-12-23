@@ -70,11 +70,13 @@ return [
     ],
 
     'home' => [
+        'guides_eyebrow' => 'Guías',
+        'guides_title'   => 'Antes de comprar, vender o hacer un trámite',
         'eyebrow'   => 'Motos en Paraguay',
         'h1_lead'   => 'Todo sobre motos en Paraguay, ',
-        'h1_accent' => 'con fuente y fecha.',
-        'lead'      => 'Modelos, precios publicados por sus fuentes, guías de compra, reparación '
-                     . 'y trámites. Consultá por WhatsApp lo que no encuentres.',
+        'h1_accent' => 'explicado simple.',
+        'lead'      => 'Guías para comprar, vender y mantener tu moto, y para tener los papeles al día. '
+                     . 'Si no encontrás lo que buscás, escribinos.',
 
         'services_eyebrow' => 'Motos',
         'services_title'   => 'Marcas y modelos',
@@ -110,7 +112,7 @@ return [
         'credentials' => [
             'Precios publicados por una fuente real, con fecha de consulta',
             'Sin reseñas ni rankings inventados',
-            'Te respondemos dentro del siguiente día hábil',
+            'Te respondemos por WhatsApp o por teléfono',
         ],
         'badge_note'     => 'de experiencia',
         'badge_fallback' => 'Equipo propio',
@@ -169,7 +171,7 @@ return [
     'cta_band' => [
         'eyebrow' => 'Consultá',
         'title'   => '¿Buscás una moto? Escribinos.',
-        'lead'    => 'Sin costo y sin compromiso. Te respondemos dentro del siguiente día hábil.',
+        'lead'    => 'Sin costo y sin compromiso. Te respondemos por WhatsApp o por teléfono.',
     ],
 
     'form' => [
@@ -186,7 +188,7 @@ return [
         'sending'         => 'Enviando…',
         'privacy_note'    => 'Usamos tus datos solo para responderte. Ver la política de privacidad.',
         'success_title'   => 'Recibimos tu consulta.',
-        'success_text'    => 'Te respondemos dentro del siguiente día hábil. Si preferís, escribinos ahora.',
+        'success_text'    => 'Te respondemos por WhatsApp o por teléfono.',
         'error_title'     => 'No pudimos enviar el formulario.',
         'error_text'      => 'Volvé a intentarlo en un momento o escribinos directamente.',
         'error_phone'     => 'Necesitamos un teléfono o WhatsApp válido para responderte.',
@@ -210,15 +212,14 @@ return [
     'contact' => [
         'eyebrow' => 'Contacto',
         'title'   => 'Hablemos de tu moto.',
-        'lead'    => 'Escribinos por WhatsApp o dejanos tus datos y te respondemos dentro '
-                   . 'del siguiente día hábil.',
+        'lead'    => 'Dejanos tus datos y te respondemos por WhatsApp o por teléfono.',
         'address' => 'Dirección',
         'hours'   => 'Horario',
         'phone'   => 'Teléfono',
         'email'   => 'Correo',
         'expect'  => 'Qué pasa después',
         'steps'   => [
-            'Te respondemos dentro del siguiente día hábil.',
+            'Te respondemos por WhatsApp o por teléfono.',
             'Te contamos lo que sabemos, con la fuente de cada dato.',
             'Si hace falta, te indicamos dónde consultar el precio vigente.',
         ],
@@ -264,7 +265,7 @@ return [
         'orientativo'           => 'Es una guía general: para tu caso puntual, confirmalo con nosotros.',
         'delegate_eyebrow'      => 'Consultanos',
         'delegate_title'        => '¿Necesitás ayuda con esto?',
-        'delegate_lead'         => 'Te respondemos dentro del siguiente día hábil con lo que sepamos '
+        'delegate_lead'         => 'Te respondemos por WhatsApp o por teléfono con lo que sepamos '
                                  . 'de tu caso.',
         'delegate_form_heading' => 'Enviar consulta',
         'related'               => 'Otras guías',

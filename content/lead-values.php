@@ -46,7 +46,7 @@ return [
         'tier'         => 'C',
         'whatsappText' => 'Hola, quiero consultar por una moto.',
         'nextStep'     => [
-            'Te respondemos dentro del siguiente día hábil.',
+            'Te respondemos por WhatsApp o por teléfono.',
             'Tené a mano el modelo que te interesa, si ya lo elegiste.',
         ],
         'nextLink'     => null,
@@ -60,7 +60,7 @@ return [
             'tier'         => 'B',
             'whatsappText' => 'Hola, quiero consultar por una moto.',
             'nextStep'     => [
-                'Te respondemos dentro del siguiente día hábil.',
+                'Te respondemos por WhatsApp o por teléfono.',
                 'Tené a mano el modelo que te interesa, si ya lo elegiste.',
             ],
             'nextLink'     => null,
@@ -72,7 +72,7 @@ return [
             'tier'         => 'A',
             'whatsappText' => 'Hola, les escribo por una marca o un comercio de motos.',
             'nextStep'     => [
-                'Te respondemos dentro del siguiente día hábil.',
+                'Te respondemos por WhatsApp o por teléfono.',
                 'Si podés, contanos qué marca o comercio representás.',
             ],
             'nextLink'     => null,

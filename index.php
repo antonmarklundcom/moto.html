@@ -36,6 +36,31 @@ require ROOT_DIR . '/partials/header.php';
     </div>
   </section>
 
+  <?php
+  /* The same cards as /guias: only guides that pass the indexing gate. */
+  $homeGuides = array_filter(
+      content('guias'),
+      static fn ($g, $slug) => is_array($g) && gate_passes(path_guide((string) $slug)),
+      ARRAY_FILTER_USE_BOTH
+  );
+  ?>
+  <?php if ($homeGuides !== []): ?>
+  <section class="section" id="guias">
+    <div class="container">
+      <p class="eyebrow"><?= e(ui('home.guides_eyebrow')) ?></p>
+      <h2 class="d2"><?= e(ui('home.guides_title')) ?></h2>
+      <div class="grid grid--3">
+        <?php foreach ($homeGuides as $homeSlug => $homeGuide): ?>
+          <a class="card card--link" href="<?= e(path_guide((string) $homeSlug)) ?>">
+            <h3 class="card-title"><?= e($homeGuide['navLabel']) ?></h3>
+            <p class="card__text"><?= e($homeGuide['metaDescription']) ?></p>
+          </a>
+        <?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+  <?php endif; ?>
+
   <section class="section" id="contacto">
     <div class="container split">
       <div class="stack">
