@@ -163,6 +163,7 @@ function content_merge(string $name, array $base, array $dev): array
 require_once ROOT_DIR . '/lib/helpers.php';
 require_once ROOT_DIR . '/lib/facts.php';
 require_once ROOT_DIR . '/lib/routes.php';
+require_once ROOT_DIR . '/lib/catalog.php';
 require_once ROOT_DIR . '/lib/render.php';
 require_once ROOT_DIR . '/lib/indexing.php';
 require_once ROOT_DIR . '/lib/leads.php';

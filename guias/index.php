@@ -42,14 +42,19 @@ require ROOT_DIR . '/partials/header.php';
       <?php if ($listGuides === []): ?>
         <p class="lead"><?= e(ui('hub.empty')) ?></p>
       <?php else: ?>
-        <div class="grid grid--3">
-          <?php foreach ($listGuides as $listSlug => $listGuide): ?>
-            <a class="card card--link" href="<?= e(path_guide((string) $listSlug)) ?>">
-              <h2 class="card-title"><?= e($listGuide['navLabel']) ?></h2>
-              <p class="card__text"><?= e($listGuide['metaDescription']) ?></p>
-            </a>
-          <?php endforeach; ?>
-        </div>
+        <?php foreach (['precios', 'compra', 'tramites', 'reparacion'] as $listGroup): ?>
+          <?php $groupGuides = array_filter($listGuides, static fn ($g) => ($g['group'] ?? '') === $listGroup); ?>
+          <?php if ($groupGuides === []) { continue; } ?>
+          <h2 class="d2" id="<?= e($listGroup) ?>"><?= e(ui('guide_groups.' . $listGroup)) ?></h2>
+          <div class="grid grid--3">
+            <?php foreach ($groupGuides as $listSlug => $listGuide): ?>
+              <a class="card card--link" href="<?= e(path_guide((string) $listSlug)) ?>">
+                <h3 class="card-title"><?= e($listGuide['navLabel']) ?></h3>
+                <p class="card__text"><?= e($listGuide['metaDescription']) ?></p>
+              </a>
+            <?php endforeach; ?>
+          </div>
+        <?php endforeach; ?>
       <?php endif; ?>
     </div>
   </section>

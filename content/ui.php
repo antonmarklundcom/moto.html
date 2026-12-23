@@ -69,14 +69,25 @@ return [
         'close_menu' => 'Cerrar',
     ],
 
+    'guide_groups' => [
+        'precios'    => 'Precios',
+        'compra'     => 'Comprar y vender',
+        'tramites'   => 'Papeles y trámites',
+        'reparacion' => 'Mantenimiento y fallas',
+    ],
+
     'home' => [
+        'brands_title'   => 'Motos por marca',
+        'brands_all'     => 'Ver todas las marcas y modelos',
         'guides_eyebrow' => 'Guías',
-        'guides_title'   => 'Antes de comprar, vender o hacer un trámite',
+        'guides_title'   => 'Precios, compra y mantenimiento',
+        'guides_all'     => 'Ver todas las guías',
+        'prices_cta'     => 'Ver precios 0 km',
         'eyebrow'   => 'Motos en Paraguay',
-        'h1_lead'   => 'Todo sobre motos en Paraguay, ',
-        'h1_accent' => 'explicado simple.',
-        'lead'      => 'Guías para comprar, vender y mantener tu moto, y para tener los papeles al día. '
-                     . 'Si no encontrás lo que buscás, escribinos.',
+        'h1_lead'   => 'Motos en Paraguay: ',
+        'h1_accent' => 'precios, modelos y guías.',
+        'lead'      => 'Precios 0 km publicados por distribuidores y comercios, con fuente y fecha. Fichas '
+                     . 'técnicas para comparar y guías para comprar bien y mantener tu moto.',
 
         'services_eyebrow' => 'Motos',
         'services_title'   => 'Marcas y modelos',
@@ -364,6 +375,10 @@ return [
 
     'model' => [
         'h1'           => '%s: precio en Paraguay y ficha técnica',
+        'h1_no_price'  => '%s en Paraguay: ficha técnica',
+        'who'          => 'Para quién es y para quién no',
+        'similar'      => 'Modelos parecidos',
+        'similar_note' => 'Mismo tipo y cilindrada cercana. La fuente y la fecha de cada dato están en la página de cada modelo.',
         'price'        => 'Precio',
         'no_price'     => 'No encontramos un precio publicado vigente. Consultá el precio actual con el distribuidor.',
         'specs'        => 'Ficha técnica',

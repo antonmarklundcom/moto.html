@@ -27,16 +27,26 @@ declare(strict_types=1);
 
 return [
     '/' => [
-        'title'       => 'moto.com.py: motos en Paraguay, guías de compra y papeles',
-        'description' => 'Motos en Paraguay: guías para elegir, comprar o vender una moto, calcular cuánto '
-                       . 'cuesta mantenerla y tener los papeles al día.',
+        'title'       => 'Motos en Paraguay: precios, modelos y guías',
+        'description' => 'Motos en Paraguay: precios 0 km publicados con fuente y fecha, fichas técnicas por '
+                       . 'marca y guías para comprar, mantener y tener los papeles al día.',
         'h1'          => '',
         'lead'        => '',
         'leadSlug'    => 'consulta',
     ],
 
+    '/motos' => [
+        'title'       => 'Marcas y modelos de motos en Paraguay',
+        'description' => 'Marcas y modelos de motos que se venden en Paraguay: Kenton, Honda, Yamaha, Star, TVS y '
+                       . 'más, con ficha técnica y precios publicados con fuente.',
+        'h1'          => 'Marcas y modelos de motos en Paraguay',
+        'lead'        => 'Elegí una marca para ver sus motos, o entrá directo a un modelo. Cada dato dice quién lo '
+                       . 'publicó y cuándo lo consultamos.',
+        'updated'     => '2026-12-23',
+    ],
+
     '/guias' => [
-        'title'       => 'Guías de motos',
+        'title'       => 'Guías de motos: precios, compra, papeles y fallas',
         'description' => 'Guías para comprar, mantener y arreglar tu moto en Paraguay, y para hacer '
                        . 'los trámites del registro y la chapa, paso a paso.',
         'h1'          => 'Guías',

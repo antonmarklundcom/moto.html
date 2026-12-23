@@ -27,7 +27,11 @@ $modelBrand = marca((string) $modelRecord['brand']);
 
 $modelTitle = trim((string) ($modelEdit['title'] ?? ''));
 if ($modelTitle === '') {
-    foreach (['%s: precio en Paraguay y ficha técnica', '%s: precio y ficha técnica', '%s en Paraguay', '%s'] as $modelPattern) {
+    /* "precio" only while the page shows one: an expired price changes the title too. */
+    $modelPatterns = modelo_current_prices($key) !== []
+        ? ['%s: precio en Paraguay y ficha técnica', '%s: precio y ficha técnica', '%s en Paraguay', '%s']
+        : ['%s en Paraguay: ficha técnica', '%s: ficha técnica', '%s'];
+    foreach ($modelPatterns as $modelPattern) {
         $modelTitle = sprintf($modelPattern, $modelName);
         if (mb_strlen($modelTitle) <= TITLE_MAX) {
             break;
@@ -39,8 +43,11 @@ $page = [
     'title'        => $modelTitle,
     'description'  => seo_description(
         $modelEdit['description'] ?? null,
-        sprintf('%s en Paraguay: ficha técnica con fuente, precio publicado cuando existe, mantenimiento, '
-              . 'repuestos y qué revisar si la comprás usada.', $modelName)
+        modelo_current_prices($key) !== []
+            ? sprintf('%s en Paraguay: precio 0 km publicado con fuente y fecha, ficha técnica completa y modelos '
+                    . 'parecidos para comparar antes de comprar.', $modelName)
+            : sprintf('%s en Paraguay: ficha técnica con fuente y fecha, para qué uso conviene y modelos parecidos '
+                    . 'para comparar antes de comprar.', $modelName)
     ),
     'path'         => path_model($key),
     'breadcrumbs'  => [
@@ -56,5 +63,5 @@ $page = [
 $layoutBody = page_body('model', $key);
 $layoutForm = ['formId' => 'modelo', 'formSource' => 'consulta', 'formModel' => $modelName];
 
-unset($modelRecord, $modelEdit, $modelBrand, $modelTitle, $modelPattern);
+unset($modelRecord, $modelEdit, $modelBrand, $modelTitle, $modelPattern, $modelPatterns);
 require ROOT_DIR . '/templates/layout.php';

@@ -39,8 +39,8 @@ return [
     'servicesHub' => '/servicios/',
 
     'legalName'   => null,                       // registered legal name
-    'description' => 'Motos en Paraguay: guías para elegir, comprar o vender una moto, calcular cuánto '
-                   . 'cuesta mantenerla y tener los papeles al día.',
+    'description' => 'Motos en Paraguay: precios 0 km publicados con fuente y fecha, fichas técnicas por '
+                   . 'marca y guías para comprar, mantener y tener los papeles al día.',
 
     // --- contact ------------------------------------------------------------
     // 'phone' and 'whatsapp' in international form, e.g. '+595 981 123 456'.
