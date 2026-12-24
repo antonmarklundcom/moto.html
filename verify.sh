@@ -178,7 +178,7 @@ REAL_ROOT="$SITE_ROOT"; SITE_ROOT="$CRM_SITE"
 start_server "$PORT" "$WORK/server-crm.log" APP_ENV=dev APP_LOG_DIR="$LOGDIR" \
   VENDERCRM_URL="http://127.0.0.1:${CRM_PORT}" VENDERCRM_API_KEY=verify-key
 run_check "leads, CRM" env APP_ENV=dev APP_LOG_DIR="$LOGDIR" VENDERCRM_API_KEY=verify-key \
-  php "$ROOT/tests/leads.php" "http://127.0.0.1:${PORT}" "$REAL_ROOT" crm
+  php "$ROOT/tests/leads.php" "http://127.0.0.1:${PORT}" "$CRM_SITE" crm
 stop_servers
 SITE_ROOT="$REAL_ROOT"
 

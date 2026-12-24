@@ -246,6 +246,10 @@ return [
             'La GL 150 es la utilitaria por excelencia: motor de 150 cc, caja de cinco marchas, tanque grande y poco peso. Es una moto pensada para trabajar, y su precio la pone entre las 150 más accesibles.',
             'Los dos frenos son a tambor. Son simples y baratos de mantener, pero con carga y lluvia tenés que frenar con más anticipación. La GL 150 Pro, que cuesta apenas un poco más, publica en su ficha arranque eléctrico y también a pedal.',
         ],
+        'paraQuien' => [
+            '**Te sirve si** buscás una moto simple para trabajar todos los días y querés cuidar el presupuesto.',
+            '**No tanto si** querés freno a disco adelante. En ese caso mirá la GTR 150 LTD.',
+        ],
         'updated' => '2026-12-23',
     ],
     'kenton/gl-150-pro' => [
