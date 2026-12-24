@@ -67,6 +67,7 @@ function render_isolated(string $file, array $vars): string
  *   ['fact' => hecho, 'label' => texto]       one sourced fact, labelled
  *   ['price' => hecho, 'label' => texto]      one published price (D6)
  *   ['table' => ['head' => [..], 'rows' => [[..], ..]], 'caption' => texto]
+ *   ['prices' => ['max' => …, 'cat' => …, 'brand' => …]]  generated price list (lib/catalog.php)
  *   ['verify' => texto]                       omitted (D14)
  *
  * Items inside list, ol and table rows may themselves be verify blocks.
@@ -106,6 +107,8 @@ function render_blocks(array $blocks): string
                 $label = isset($block['label']) ? '<strong>' . inline((string) $block['label']) . ':</strong> ' : '';
                 $html .= '<p>' . $label . $fact . "</p>\n";
             }
+        } elseif (isset($block['prices']) && is_array($block['prices'])) {
+            $html .= catalog_price_table($block['prices']);
         } elseif (isset($block['table']['rows'])) {
             $rows = array_filter(visible((array) $block['table']['rows']), 'is_array');
             if ($rows !== []) {

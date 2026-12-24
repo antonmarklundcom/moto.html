@@ -27,16 +27,26 @@ declare(strict_types=1);
 
 return [
     '/' => [
-        'title'       => 'moto.com.py: motos en Paraguay, precios y guías',
-        'description' => 'Motos en Paraguay: modelos, precios publicados por fuentes reales, guías de '
-                       . 'compra, reparación y trámites. Consultá por WhatsApp.',
+        'title'       => 'Motos en Paraguay: precios, modelos y guías',
+        'description' => 'Motos en Paraguay: precios 0 km publicados con fuente y fecha, fichas técnicas por '
+                       . 'marca y guías para comprar, mantener y tener los papeles al día.',
         'h1'          => '',
         'lead'        => '',
         'leadSlug'    => 'consulta',
     ],
 
+    '/motos' => [
+        'title'       => 'Marcas y modelos de motos en Paraguay',
+        'description' => 'Marcas y modelos de motos que se venden en Paraguay: Kenton, Honda, Yamaha, Star, TVS y '
+                       . 'más, con ficha técnica y precios publicados con fuente.',
+        'h1'          => 'Marcas y modelos de motos en Paraguay',
+        'lead'        => 'Elegí una marca para ver sus motos, o entrá directo a un modelo. Cada dato dice quién lo '
+                       . 'publicó y cuándo lo consultamos.',
+        'updated'     => '2026-12-23',
+    ],
+
     '/guias' => [
-        'title'       => 'Guías de motos',
+        'title'       => 'Guías de motos: precios, compra, papeles y fallas',
         'description' => 'Guías para comprar, mantener y arreglar tu moto en Paraguay, y para hacer '
                        . 'los trámites del registro y la chapa, paso a paso.',
         'h1'          => 'Guías',
@@ -45,8 +55,8 @@ return [
 
     '/contacto' => [
         'title'       => 'Contacto',
-        'description' => 'Escribinos por WhatsApp o dejanos tus datos para consultar por una moto, un '
-                       . 'modelo o un trámite: te respondemos dentro del siguiente día hábil.',
+        'description' => 'Dejanos tus datos para consultar por una moto, un modelo o un trámite en Paraguay: '
+                       . 'te respondemos por WhatsApp o por teléfono.',
         'h1'          => '',
         'lead'        => '',
         'leadSlug'    => 'consulta',
@@ -55,7 +65,7 @@ return [
     /* Confirmation after a lead (PLAN §2.1): noindex, out of the sitemap. */
     '/gracias' => [
         'title'       => 'Recibimos tu consulta',
-        'description' => 'Recibimos tu consulta en moto.com.py. Te respondemos dentro del siguiente día hábil.',
+        'description' => 'Recibimos tu consulta en moto.com.py. Te respondemos por WhatsApp o por teléfono.',
         'h1'          => 'Recibimos tu consulta',
         'lead'        => '',
         'gate'        => 'never',

@@ -107,6 +107,7 @@ $modelos = [];
 $warnings = [];
 $next = 100;
 $files = glob($root . '/docs/research/catalogo/*.json');
+$verified = json_decode((string) file_get_contents(__DIR__ . '/verificacion.json'), true, 512, JSON_THROW_ON_ERROR);
 sort($files);
 
 foreach ($files as $file) {
@@ -254,6 +255,42 @@ foreach ($modelos as &$row) {
     $row['specs'] = array_merge(array_intersect_key(array_flip($specKeys), $row['specs']), $row['specs']);
 }
 unset($row);
+// Only figures found again on the live source page (verificacion.json) are published, with that date.
+foreach ($modelos as $key => &$row) {
+    $okSpecs = $verified['modelos'][$key]['specs'] ?? [];
+    $okPrices = array_map(fn ($p) => $p['value'] . '|' . $p['url'], $verified['modelos'][$key]['prices'] ?? []);
+    $row['specs'] = array_intersect_key($row['specs'], array_flip($okSpecs));
+    $row['prices'] = array_values(array_filter($row['prices'],
+        fn ($p) => in_array($p['value'] . '|' . $p['source']['url'], $okPrices, true)));
+    $urls = [];
+    foreach ($row['specs'] as &$f) {
+        // Units in lower case and one space; the figure itself is never touched.
+        if (is_string($f['value'])) {
+            $f['value'] = preg_replace_callback('/(\\d)\\s*(LITROS|Litros|KG|Kg|kg|mm)\\b/', fn ($x) => $x[1] . ' ' . strtolower($x[2]), $f['value']);
+        }
+        $f['accessed'] = $verified['date'];
+        $urls[] = $f['source']['url'];
+    }
+    unset($f);
+    foreach ($row['prices'] as &$f) {
+        $f['accessed'] = $verified['date'];
+        $urls[] = $f['source']['url'];
+    }
+    unset($f);
+    foreach ($row['sources'] as &$s) {
+        if (in_array($s['url'], $urls, true)) {
+            $s['accessed'] = $verified['date'];
+            $s['method'] = 'page';
+        }
+    }
+    unset($s);
+}
+unset($row);
+foreach ($verified['marcas'] as $slug) {
+    if (isset($marcas[$slug])) {
+        $marcas[$slug]['distributor']['accessed'] = $verified['date'];
+    }
+}
 uasort($marcas, fn ($a, $b) => $a['sortOrder'] <=> $b['sortOrder']);
 uksort($modelos, function ($a, $b) use ($marcas, $modelos) {
     return [$marcas[$modelos[$a]['brand']]['sortOrder'], $a] <=> [$marcas[$modelos[$b]['brand']]['sortOrder'], $b];

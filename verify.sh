@@ -104,7 +104,7 @@ run_check "tests/indexing.php" env -u SITE_NOINDEX APP_ENV=dev php "$ROOT/tests/
 # ---------------------------------------------------------- 3. market module --
 step "market module"
 market_out=$(php -r '
-require "'"$SITE_ROOT"'/lib/bootstrap.php";
+require $argv[1] . "/lib/bootstrap.php";
 $fail = 0;
 $say  = function (string $m) use (&$fail) { echo $m, "\n"; $fail = 1; };
 $contract = [
@@ -124,7 +124,7 @@ foreach (glob(ROOT_DIR . "/lib/market/*.php") as $file) {
 market_id() === "py" && fmt_money(12500000) !== "Gs. 12.500.000" && $say("fmt_money() must print Gs. 12.500.000 (PLAN D9), got " . fmt_money(12500000));
 str_contains(fmt_date_long("2026-09-04"), "2026") || $say("fmt_date_long() lost the year");
 exit($fail);
-' 2>&1)
+' "$SITE_ROOT" 2>&1)
 if [ -z "$market_out" ]; then ok "the market module implements the contract; Gs. 12.500.000"; else fail "market module"; echo "$market_out" | sed 's/^/        /'; fi
 
 # ------------------------------------------------------- 4. content integrity --
@@ -167,11 +167,20 @@ LOGDIR="$WORK/logs-crm"; mkdir -p "$LOGDIR"
 CRM_PORT=$((PORT + 1))
 APP_LOG_DIR="$LOGDIR" php -S "127.0.0.1:${CRM_PORT}" "$ROOT/tests/mock-crm.php" >"$WORK/mock-crm.log" 2>&1 &
 SERVER_PIDS+=($!)
+# The real CRM settings loader accepts only a public https origin (tested by
+# tests/vendercrm-config.php), so this step alone serves a throwaway copy of the
+# site with a stand-in loader. enviar.php and everything else is the real code.
+run_check "tests/vendercrm-config.php" php "$ROOT/tests/vendercrm-config.php"
+CRM_SITE="$WORK/crm-site"; mkdir -p "$CRM_SITE"
+tar -C "$SITE_ROOT" --exclude=.git --exclude=node_modules --exclude=./dist --exclude=./logs -cf - . | tar -C "$CRM_SITE" -xf -
+cp "$ROOT/tests/crm-config-stub.php" "$CRM_SITE/lib/vendercrm-config.php"
+REAL_ROOT="$SITE_ROOT"; SITE_ROOT="$CRM_SITE"
 start_server "$PORT" "$WORK/server-crm.log" APP_ENV=dev APP_LOG_DIR="$LOGDIR" \
   VENDERCRM_URL="http://127.0.0.1:${CRM_PORT}" VENDERCRM_API_KEY=verify-key
 run_check "leads, CRM" env APP_ENV=dev APP_LOG_DIR="$LOGDIR" VENDERCRM_API_KEY=verify-key \
-  php "$ROOT/tests/leads.php" "http://127.0.0.1:${PORT}" "$SITE_ROOT" crm
+  php "$ROOT/tests/leads.php" "http://127.0.0.1:${PORT}" "$CRM_SITE" crm
 stop_servers
+SITE_ROOT="$REAL_ROOT"
 
 # ------------------------------------------------------- 8. PHP diagnostics --
 step "php warnings"

@@ -1,0 +1,1112 @@
+{
+ "date": "2026-12-23",
+ "method": "each stored figure searched in the live source page; only exact matches are listed. Yamaha YBR 125Z: brakes left out, the published text (\"Disco 130 mm\") is not credible",
+ "marcas": [
+  "honda",
+  "star",
+  "suzuki",
+  "tvs",
+  "kenton",
+  "triumph",
+  "leopard",
+  "buler"
+ ],
+ "modelos": {
+  "honda/cb1-125": {
+   "specs": [],
+   "prices": [
+    {
+     "value": 13950000,
+     "url": "https://www.classicmotos.com.py/producto/honda-cb1-125/"
+    }
+   ]
+  },
+  "honda/navi-110": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "neumatico_del",
+    "neumatico_tras"
+   ],
+   "prices": []
+  },
+  "honda/nx500": {
+   "specs": [
+    "cc"
+   ],
+   "prices": []
+  },
+  "honda/wave": {
+   "specs": [
+    "cc",
+    "transmision",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "honda/x-adv-750": {
+   "specs": [
+    "cc",
+    "transmision"
+   ],
+   "prices": []
+  },
+  "honda/xr-150": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 21500000,
+     "url": "https://www.classicmotos.com.py/producto/honda-xr150l/"
+    }
+   ]
+  },
+  "honda/xr-190": {
+   "specs": [],
+   "prices": [
+    {
+     "value": 26500000,
+     "url": "https://www.classicmotos.com.py/producto/honda-xr190l/"
+    }
+   ]
+  },
+  "honda/xr-250-tornado": {
+   "specs": [
+    "cc",
+    "potencia",
+    "torque",
+    "transmision",
+    "refrigeracion"
+   ],
+   "prices": [
+    {
+     "value": 49300000,
+     "url": "https://www.classicmotos.com.py/producto/xr-250-tornado/"
+    }
+   ]
+  },
+  "star/150-x": {
+   "specs": [
+    "cc"
+   ],
+   "prices": []
+  },
+  "star/a1-110": {
+   "specs": [
+    "cc",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "star/dax-110": {
+   "specs": [
+    "cc",
+    "arranque",
+    "freno_del",
+    "freno_tras"
+   ],
+   "prices": []
+  },
+  "star/dax-a-110": {
+   "specs": [
+    "cc",
+    "freno_del"
+   ],
+   "prices": []
+  },
+  "star/fxz-150": {
+   "specs": [
+    "cc"
+   ],
+   "prices": []
+  },
+  "star/genius-125": {
+   "specs": [
+    "cc",
+    "freno_del",
+    "freno_tras"
+   ],
+   "prices": []
+  },
+  "star/magic-125": {
+   "specs": [
+    "cc",
+    "freno_del",
+    "freno_tras"
+   ],
+   "prices": []
+  },
+  "star/new-desert-150": {
+   "specs": [
+    "cc"
+   ],
+   "prices": []
+  },
+  "star/nt-a-150": {
+   "specs": [
+    "cc",
+    "freno_del",
+    "freno_tras"
+   ],
+   "prices": []
+  },
+  "star/rx4-150": {
+   "specs": [
+    "cc",
+    "freno_del",
+    "freno_tras"
+   ],
+   "prices": []
+  },
+  "star/smx-150": {
+   "specs": [
+    "cc",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "neumatico_del",
+    "neumatico_tras"
+   ],
+   "prices": []
+  },
+  "star/star-125": {
+   "specs": [
+    "cc",
+    "freno_del",
+    "freno_tras"
+   ],
+   "prices": []
+  },
+  "star/star-150": {
+   "specs": [
+    "cc",
+    "freno_del",
+    "freno_tras"
+   ],
+   "prices": []
+  },
+  "star/star-200": {
+   "specs": [
+    "cc",
+    "arranque",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "star/xrm-150": {
+   "specs": [
+    "cc"
+   ],
+   "prices": []
+  },
+  "star/xvr-200": {
+   "specs": [
+    "cc",
+    "arranque",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "yamaha/mt-03": {
+   "specs": [
+    "cc"
+   ],
+   "prices": []
+  },
+  "yamaha/mt-09": {
+   "specs": [],
+   "prices": [
+    {
+     "value": 14900,
+     "url": "https://www.chacomer.com.py/moto/moto-yamaha-mt-09-abs-negro.html"
+    }
+   ]
+  },
+  "yamaha/xtz-125": {
+   "specs": [
+    "cc",
+    "refrigeracion"
+   ],
+   "prices": [
+    {
+     "value": 21210000,
+     "url": "https://www.chacomer.com.py/motocicleta-trail-yamaha-xtz125.html"
+    }
+   ]
+  },
+  "yamaha/xtz-150": {
+   "specs": [
+    "cc",
+    "potencia",
+    "torque",
+    "tanque",
+    "peso",
+    "refrigeracion",
+    "altura_asiento"
+   ],
+   "prices": [
+    {
+     "value": 25000000,
+     "url": "https://www.chacomer.com.py/motocicleta-trail-yamaha-xtz150.html"
+    },
+    {
+     "value": 25000000,
+     "url": "https://www.chacomer.com.py/motocicleta-trail-yamaha-xtz150.html"
+    }
+   ]
+  },
+  "yamaha/ybr-125z": {
+   "specs": [
+    "cc",
+    "potencia",
+    "arranque",
+    "tanque",
+    "refrigeracion"
+   ],
+   "prices": [
+    {
+     "value": 16800000,
+     "url": "https://www.chacomer.com.py/motocicleta-utilitaria-yamaha-ybr125z.html"
+    }
+   ]
+  },
+  "yamaha/yc-z-110": {
+   "specs": [
+    "cc",
+    "potencia",
+    "tanque",
+    "refrigeracion",
+    "alimentacion"
+   ],
+   "prices": [
+    {
+     "value": 11500000,
+     "url": "https://www.chacomer.com.py/motocicleta-utilitaria-yamaha-yc-z-110.html"
+    }
+   ]
+  },
+  "suzuki/dr-650": {
+   "specs": [
+    "cc",
+    "transmision",
+    "arranque",
+    "tanque",
+    "peso",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "suzuki/gixxer-150": {
+   "specs": [
+    "cc",
+    "transmision",
+    "arranque",
+    "tanque",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "suzuki/gixxer-250": {
+   "specs": [
+    "cc",
+    "transmision",
+    "arranque",
+    "tanque",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "suzuki/v-strom-1050": {
+   "specs": [
+    "cc"
+   ],
+   "prices": []
+  },
+  "suzuki/v-strom-250": {
+   "specs": [
+    "cc",
+    "arranque",
+    "tanque",
+    "peso",
+    "altura_asiento"
+   ],
+   "prices": [
+    {
+     "value": 4990,
+     "url": "https://suzukimotos.com.py/modelo/v-strom-250sx"
+    }
+   ]
+  },
+  "suzuki/v-strom-800": {
+   "specs": [
+    "cc"
+   ],
+   "prices": []
+  },
+  "bajaj/boxer-150": {
+   "specs": [
+    "motor"
+   ],
+   "prices": []
+  },
+  "tvs/apache-rtr-160-2v": {
+   "specs": [],
+   "prices": [
+    {
+     "value": 14111000,
+     "url": "https://www.chacomer.com.py/catalog/category/view/s/tvs/id/760/"
+    },
+    {
+     "value": 14111000,
+     "url": "https://www.chacomer.com.py/motocicleta-rutera-tvs-apache-rtr-160-2v.html"
+    }
+   ]
+  },
+  "tvs/hlx-150": {
+   "specs": [],
+   "prices": [
+    {
+     "value": 9402000,
+     "url": "https://www.chacomer.com.py/catalog/category/view/s/tvs/id/760/"
+    }
+   ]
+  },
+  "tvs/hlx-150-f": {
+   "specs": [
+    "cc",
+    "transmision"
+   ],
+   "prices": [
+    {
+     "value": 10077000,
+     "url": "https://www.chacomer.com.py/motocicleta-rutera-tvs-hlx-150-f.html"
+    }
+   ]
+  },
+  "tvs/neo-nx-110": {
+   "specs": [
+    "cc",
+    "potencia",
+    "torque"
+   ],
+   "prices": [
+    {
+     "value": 7555000,
+     "url": "https://www.chacomer.com.py/motocicleta-cub-motoneta-tvs-neo-nx-110.html"
+    }
+   ]
+  },
+  "tvs/raider-125": {
+   "specs": [
+    "cc",
+    "potencia",
+    "tanque",
+    "refrigeracion",
+    "altura_asiento"
+   ],
+   "prices": [
+    {
+     "value": 12484968,
+     "url": "https://www.chacomer.com.py/motocicleta-rutera-tvs-raider-125.html"
+    }
+   ]
+  },
+  "tvs/ronin-225": {
+   "specs": [],
+   "prices": [
+    {
+     "value": 26203000,
+     "url": "https://www.chacomer.com.py/catalog/category/view/s/tvs/id/760/"
+    },
+    {
+     "value": 26203000,
+     "url": "https://www.chacomer.com.py/motocicleta-rutera-tvs-ronin-225.html"
+    }
+   ]
+  },
+  "tvs/stryker-125": {
+   "specs": [],
+   "prices": [
+    {
+     "value": 10349000,
+     "url": "https://www.chacomer.com.py/catalog/category/view/s/tvs/id/760/"
+    }
+   ]
+  },
+  "kenton/blitz-110": {
+   "specs": [
+    "cc",
+    "potencia",
+    "motor"
+   ],
+   "prices": [
+    {
+     "value": 6279000,
+     "url": "https://kenton.com.py/moto/blitz-110-se/"
+    },
+    {
+     "value": 7074000,
+     "url": "https://kenton.com.py/moto/blitz-110-automatic/"
+    }
+   ]
+  },
+  "kenton/blitz-125-sport": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 7513000,
+     "url": "https://kenton.com.py/moto/blitz-125-sport/"
+    },
+    {
+     "value": 7513000,
+     "url": "https://www.chacomer.com.py/motocicleta-cub-motoneta-kenton-blitz-125-sport.html"
+    }
+   ]
+  },
+  "kenton/bravo-125": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "alimentacion",
+    "altura_asiento"
+   ],
+   "prices": []
+  },
+  "kenton/bull-200": {
+   "specs": [
+    "cc",
+    "freno_del",
+    "freno_tras"
+   ],
+   "prices": []
+  },
+  "kenton/classic-125": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "motor",
+    "neumatico_del",
+    "neumatico_tras"
+   ],
+   "prices": [
+    {
+     "value": 6505000,
+     "url": "https://kenton.com.py/moto/classic-125/"
+    }
+   ]
+  },
+  "kenton/classic-150": {
+   "specs": [
+    "cc",
+    "potencia",
+    "arranque",
+    "tanque",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "kenton/dkr-150": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "motor",
+    "neumatico_del",
+    "neumatico_tras"
+   ],
+   "prices": [
+    {
+     "value": 10939000,
+     "url": "https://kenton.com.py/moto/dakar-150/"
+    }
+   ]
+  },
+  "kenton/dkr-200": {
+   "specs": [
+    "cc",
+    "potencia",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "refrigeracion"
+   ],
+   "prices": [
+    {
+     "value": 12047000,
+     "url": "https://kenton.com.py/moto/dakar-200/"
+    },
+    {
+     "value": 12047000,
+     "url": "https://www.chacomer.com.py/motocicleta-trail-kenton-dkr-200.html"
+    }
+   ]
+  },
+  "kenton/e-kenton-next-v1": {
+   "specs": [
+    "potencia",
+    "velocidad_max"
+   ],
+   "prices": [
+    {
+     "value": 7282000,
+     "url": "https://kenton.com.py/moto/e-kenton-next-v1/"
+    }
+   ]
+  },
+  "kenton/e-kenton-next-v3": {
+   "specs": [
+    "velocidad_max"
+   ],
+   "prices": [
+    {
+     "value": 8092000,
+     "url": "https://kenton.com.py/moto/e-kenton-next-v3/"
+    }
+   ]
+  },
+  "kenton/e-kenton-next-v5": {
+   "specs": [],
+   "prices": [
+    {
+     "value": 8506000,
+     "url": "https://kenton.com.py/moto/e-kenton-next-v5/"
+    }
+   ]
+  },
+  "kenton/fusion-125": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 7641000,
+     "url": "https://kenton.com.py/moto/fusion-125/"
+    },
+    {
+     "value": 7641000,
+     "url": "https://www.chacomer.com.py/motocicleta-cub-motoneta-kenton-fusion-125.html"
+    }
+   ]
+  },
+  "kenton/fusion-135": {
+   "specs": [],
+   "prices": [
+    {
+     "value": 7780000,
+     "url": "https://kenton.com.py/moto/fusion-135/"
+    },
+    {
+     "value": 7780000,
+     "url": "https://kenton.com.py/moto/fusion-135/"
+    }
+   ]
+  },
+  "kenton/gl-125": {
+   "specs": [
+    "cc",
+    "refrigeracion"
+   ],
+   "prices": [
+    {
+     "value": 6618000,
+     "url": "https://kenton.com.py/moto/gl-125/"
+    },
+    {
+     "value": 6618000,
+     "url": "https://www.chacomer.com.py/motocicleta-utilitaria-kenton-gl-125.html"
+    }
+   ]
+  },
+  "kenton/gl-150": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "neumatico_del",
+    "neumatico_tras"
+   ],
+   "prices": [
+    {
+     "value": 7489000,
+     "url": "https://kenton.com.py/moto/gl-150/"
+    }
+   ]
+  },
+  "kenton/gl-150-pro": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "motor",
+    "alimentacion",
+    "neumatico_del",
+    "neumatico_tras",
+    "altura_asiento"
+   ],
+   "prices": [
+    {
+     "value": 7715000,
+     "url": "https://kenton.com.py/moto/gl-150-pro/"
+    }
+   ]
+  },
+  "kenton/gtr-150": {
+   "specs": [
+    "cc",
+    "potencia",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "motor"
+   ],
+   "prices": [
+    {
+     "value": 9063000,
+     "url": "https://kenton.com.py/moto/gtr-150/"
+    }
+   ]
+  },
+  "kenton/gtr-150-ltd": {
+   "specs": [
+    "cc",
+    "potencia",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso"
+   ],
+   "prices": [
+    {
+     "value": 9556000,
+     "url": "https://kenton.com.py/moto/gtr-150-ltd/"
+    }
+   ]
+  },
+  "kenton/gtr-200-ltd": {
+   "specs": [
+    "cc",
+    "potencia",
+    "tanque"
+   ],
+   "prices": [
+    {
+     "value": 10833000,
+     "url": "https://kenton.com.py/moto/gtr-200-ltd/"
+    },
+    {
+     "value": 10833000,
+     "url": "https://www.chacomer.com.py/motocicleta-rutera-kenton-gtr-200-ltd.html"
+    }
+   ]
+  },
+  "kenton/quest-200": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 22600000,
+     "url": "https://kenton.com.py/moto/quest-200/"
+    },
+    {
+     "value": 22600000,
+     "url": "https://www.chacomer.com.py/cuaciclon-atv-kenton-quest-200.html"
+    }
+   ]
+  },
+  "kenton/quest-300-4x4": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 38974000,
+     "url": "https://kenton.com.py/moto/quest-300-4x4/"
+    }
+   ]
+  },
+  "kenton/quest-atv-500-4x4": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 47571000,
+     "url": "https://kenton.com.py/moto/quest-atv-500-4x4/"
+    }
+   ]
+  },
+  "kenton/quick-125": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "freno_del",
+    "freno_tras",
+    "alimentacion",
+    "neumatico_del",
+    "neumatico_tras",
+    "altura_asiento"
+   ],
+   "prices": []
+  },
+  "kenton/road-power-170": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "alimentacion",
+    "neumatico_del",
+    "neumatico_tras",
+    "altura_asiento"
+   ],
+   "prices": [
+    {
+     "value": 9500000,
+     "url": "https://www.chacomer.com.py/motocicleta-scooter-kenton-road-power.html"
+    }
+   ]
+  },
+  "kenton/shark-150": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "motor",
+    "neumatico_del",
+    "neumatico_tras",
+    "altura_asiento"
+   ],
+   "prices": [
+    {
+     "value": 9981000,
+     "url": "https://kenton.com.py/moto/shark-150/"
+    }
+   ]
+  },
+  "kenton/shark-200": {
+   "specs": [
+    "cc",
+    "potencia",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "altura_asiento"
+   ],
+   "prices": [
+    {
+     "value": 10621000,
+     "url": "https://www.chacomer.com.py/motocicleta-trail-kenton-shark-200.html"
+    }
+   ]
+  },
+  "kenton/skua-150": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "motor",
+    "alimentacion",
+    "neumatico_del",
+    "neumatico_tras",
+    "altura_asiento"
+   ],
+   "prices": [
+    {
+     "value": 9189000,
+     "url": "https://kenton.com.py/moto/skua-150/"
+    }
+   ]
+  },
+  "kenton/stratta-200": {
+   "specs": [
+    "cc",
+    "potencia",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "refrigeracion",
+    "alimentacion",
+    "altura_asiento"
+   ],
+   "prices": [
+    {
+     "value": 13350000,
+     "url": "https://www.chacomer.com.py/motocicleta-utilitaria-kenton-stratta-200.html"
+    }
+   ]
+  },
+  "kenton/symphony-125s": {
+   "specs": [
+    "cc"
+   ],
+   "prices": []
+  },
+  "kenton/transporter-150-hd": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 17984000,
+     "url": "https://kenton.com.py/moto/transporter-150-hd/"
+    },
+    {
+     "value": 17984000,
+     "url": "https://www.chacomer.com.py/triciclo-motocarga-kenton-transporter-150-hd.html"
+    }
+   ]
+  },
+  "kenton/transporter-180": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 18880000,
+     "url": "https://kenton.com.py/familia/motocargas/"
+    }
+   ]
+  },
+  "kenton/transporter-210-hd": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 22330000,
+     "url": "https://kenton.com.py/moto/transporter-210-hd/"
+    },
+    {
+     "value": 22330000,
+     "url": "https://www.chacomer.com.py/triciclo-motocarga-kenton-transporter-210-hd.html"
+    }
+   ]
+  },
+  "kenton/volkano-125": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 11202000,
+     "url": "https://kenton.com.py/moto/volkano-125/"
+    },
+    {
+     "value": 11202000,
+     "url": "https://www.chacomer.com.py/cuaciclon-atv-kenton-volkano-125.html"
+    }
+   ]
+  },
+  "kenton/volkano-150-off-road": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 16900000,
+     "url": "https://kenton.com.py/familia/atv-cuaci/"
+    },
+    {
+     "value": 16900000,
+     "url": "https://kenton.com.py/moto/volkano-150-off-road/"
+    }
+   ]
+  },
+  "kenton/volkano-250-off-road": {
+   "specs": [
+    "cc"
+   ],
+   "prices": [
+    {
+     "value": 18685000,
+     "url": "https://kenton.com.py/familia/atv-cuaci/"
+    },
+    {
+     "value": 18685000,
+     "url": "https://www.chacomer.com.py/cuaciclon-atv-kenton-volkano-250-off-road.html"
+    }
+   ]
+  },
+  "bmw-motorrad/g-310-gs": {
+   "specs": [
+    "cc",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "triumph/scrambler-400x": {
+   "specs": [
+    "cc",
+    "potencia",
+    "torque",
+    "transmision"
+   ],
+   "prices": []
+  },
+  "triumph/speed-400": {
+   "specs": [
+    "cc",
+    "potencia",
+    "torque",
+    "transmision"
+   ],
+   "prices": []
+  },
+  "taiga/motocarro-tl200zh-3": {
+   "specs": [
+    "cc",
+    "potencia",
+    "motor"
+   ],
+   "prices": [
+    {
+     "value": 16810000,
+     "url": "https://www.gonzalezgimenez.com.py/producto/6973/motocarro-taiga-tl200zh-3-2024-negro-ctecho-metal"
+    }
+   ]
+  },
+  "taiga/tl200-rally": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "leopard/hb-125-grand-tour": {
+   "specs": [
+    "cc",
+    "potencia",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "motor",
+    "refrigeracion",
+    "alimentacion"
+   ],
+   "prices": []
+  },
+  "leopard/hb1-110": {
+   "specs": [
+    "cc",
+    "potencia",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "peso",
+    "motor",
+    "refrigeracion",
+    "alimentacion"
+   ],
+   "prices": []
+  },
+  "leopard/ht-150-ba": {
+   "specs": [
+    "cc",
+    "arranque",
+    "tanque",
+    "motor",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "leopard/ht-200-ba": {
+   "specs": [
+    "cc",
+    "potencia",
+    "transmision",
+    "arranque",
+    "freno_del",
+    "freno_tras",
+    "tanque",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "leopard/kh-200": {
+   "specs": [
+    "cc",
+    "potencia",
+    "refrigeracion"
+   ],
+   "prices": []
+  },
+  "super-soco/tc-wanderer": {
+   "specs": [
+    "velocidad_max"
+   ],
+   "prices": [
+    {
+     "value": 25500000,
+     "url": "https://tuquantum.com.py/producto/tc/"
+    }
+   ]
+  },
+  "super-soco/tc-wanderer-pro": {
+   "specs": [
+    "velocidad_max"
+   ],
+   "prices": [
+    {
+     "value": 37000000,
+     "url": "https://tuquantum.com.py/producto/tc-wanderer-pro/"
+    }
+   ]
+  }
+ }
+}

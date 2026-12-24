@@ -39,8 +39,8 @@ return [
     'servicesHub' => '/servicios/',
 
     'legalName'   => null,                       // registered legal name
-    'description' => 'Motos en Paraguay: modelos, precios publicados por fuentes reales, guías de '
-                   . 'compra, reparación y trámites. Consultá por WhatsApp.',
+    'description' => 'Motos en Paraguay: precios 0 km publicados con fuente y fecha, fichas técnicas por '
+                   . 'marca y guías para comprar, mantener y tener los papeles al día.',
 
     // --- contact ------------------------------------------------------------
     // 'phone' and 'whatsapp' in international form, e.g. '+595 981 123 456'.

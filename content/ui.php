@@ -69,12 +69,25 @@ return [
         'close_menu' => 'Cerrar',
     ],
 
+    'guide_groups' => [
+        'precios'    => 'Precios',
+        'compra'     => 'Comprar y vender',
+        'tramites'   => 'Papeles y trámites',
+        'reparacion' => 'Mantenimiento y fallas',
+    ],
+
     'home' => [
+        'brands_title'   => 'Motos por marca',
+        'brands_all'     => 'Ver todas las marcas y modelos',
+        'guides_eyebrow' => 'Guías',
+        'guides_title'   => 'Precios, compra y mantenimiento',
+        'guides_all'     => 'Ver todas las guías',
+        'prices_cta'     => 'Ver precios 0 km',
         'eyebrow'   => 'Motos en Paraguay',
-        'h1_lead'   => 'Todo sobre motos en Paraguay, ',
-        'h1_accent' => 'con fuente y fecha.',
-        'lead'      => 'Modelos, precios publicados por sus fuentes, guías de compra, reparación '
-                     . 'y trámites. Consultá por WhatsApp lo que no encuentres.',
+        'h1_lead'   => 'Motos en Paraguay: ',
+        'h1_accent' => 'precios, modelos y guías.',
+        'lead'      => 'Precios 0 km publicados por distribuidores y comercios, con fuente y fecha. Fichas '
+                     . 'técnicas para comparar y guías para comprar bien y mantener tu moto.',
 
         'services_eyebrow' => 'Motos',
         'services_title'   => 'Marcas y modelos',
@@ -110,7 +123,7 @@ return [
         'credentials' => [
             'Precios publicados por una fuente real, con fecha de consulta',
             'Sin reseñas ni rankings inventados',
-            'Te respondemos dentro del siguiente día hábil',
+            'Te respondemos por WhatsApp o por teléfono',
         ],
         'badge_note'     => 'de experiencia',
         'badge_fallback' => 'Equipo propio',
@@ -169,7 +182,7 @@ return [
     'cta_band' => [
         'eyebrow' => 'Consultá',
         'title'   => '¿Buscás una moto? Escribinos.',
-        'lead'    => 'Sin costo y sin compromiso. Te respondemos dentro del siguiente día hábil.',
+        'lead'    => 'Sin costo y sin compromiso. Te respondemos por WhatsApp o por teléfono.',
     ],
 
     'form' => [
@@ -186,7 +199,7 @@ return [
         'sending'         => 'Enviando…',
         'privacy_note'    => 'Usamos tus datos solo para responderte. Ver la política de privacidad.',
         'success_title'   => 'Recibimos tu consulta.',
-        'success_text'    => 'Te respondemos dentro del siguiente día hábil. Si preferís, escribinos ahora.',
+        'success_text'    => 'Te respondemos por WhatsApp o por teléfono.',
         'error_title'     => 'No pudimos enviar el formulario.',
         'error_text'      => 'Volvé a intentarlo en un momento o escribinos directamente.',
         'error_phone'     => 'Necesitamos un teléfono o WhatsApp válido para responderte.',
@@ -210,15 +223,14 @@ return [
     'contact' => [
         'eyebrow' => 'Contacto',
         'title'   => 'Hablemos de tu moto.',
-        'lead'    => 'Escribinos por WhatsApp o dejanos tus datos y te respondemos dentro '
-                   . 'del siguiente día hábil.',
+        'lead'    => 'Dejanos tus datos y te respondemos por WhatsApp o por teléfono.',
         'address' => 'Dirección',
         'hours'   => 'Horario',
         'phone'   => 'Teléfono',
         'email'   => 'Correo',
         'expect'  => 'Qué pasa después',
         'steps'   => [
-            'Te respondemos dentro del siguiente día hábil.',
+            'Te respondemos por WhatsApp o por teléfono.',
             'Te contamos lo que sabemos, con la fuente de cada dato.',
             'Si hace falta, te indicamos dónde consultar el precio vigente.',
         ],
@@ -264,7 +276,7 @@ return [
         'orientativo'           => 'Es una guía general: para tu caso puntual, confirmalo con nosotros.',
         'delegate_eyebrow'      => 'Consultanos',
         'delegate_title'        => '¿Necesitás ayuda con esto?',
-        'delegate_lead'         => 'Te respondemos dentro del siguiente día hábil con lo que sepamos '
+        'delegate_lead'         => 'Te respondemos por WhatsApp o por teléfono con lo que sepamos '
                                  . 'de tu caso.',
         'delegate_form_heading' => 'Enviar consulta',
         'related'               => 'Otras guías',
@@ -363,6 +375,10 @@ return [
 
     'model' => [
         'h1'           => '%s: precio en Paraguay y ficha técnica',
+        'h1_no_price'  => '%s en Paraguay: ficha técnica',
+        'who'          => 'Para quién es y para quién no',
+        'similar'      => 'Modelos parecidos',
+        'similar_note' => 'Mismo tipo y cilindrada cercana. La fuente y la fecha de cada dato están en la página de cada modelo.',
         'price'        => 'Precio',
         'no_price'     => 'No encontramos un precio publicado vigente. Consultá el precio actual con el distribuidor.',
         'specs'        => 'Ficha técnica',
